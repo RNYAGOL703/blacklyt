@@ -1,0 +1,120 @@
+body {
+    background-color: rgb(54, 53, 53);
+    color: white;
+    font-family: Arial, sans-serif;
+    margin: 0px;
+}
+.header-button {
+    background-color: rgb(54, 53, 53);
+    color: white;
+    border: none;
+    padding: 20px;
+    cursor: pointer;
+    border-radius: 40px;
+}
+
+.header-button:hover {
+    color: rgb(54, 53, 53);
+    background-color: gold;
+    border: none;
+    padding: 20px;
+    border-radius: 40px;
+}
+
+header {
+    background-color: black;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem;
+}
+nav {
+    list-style: none;
+    display: flex;
+    gap: 1rem;
+}
+nav a {
+    color: white;
+    text-decoration: none;
+}
+nav a:hover {
+    text-decoration: underline;
+    color: gold;
+}
+header img {
+    height: 100px;
+}
+
+.hero{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 2rem;
+    background-color: black;
+    color: white;
+}
+
+.hero img {
+    max-width: 100%;
+    height: auto;
+}
+.hero h1 {
+    font-size: 50px;
+    margin-bottom: 1rem;
+    width: 80%;
+}
+.hero p {
+    font-size: 20px;
+    width: 80%;
+    color: gold;
+}
+footer {
+    background-color: black;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem;
+}
+
+form{
+    display: grid;
+    border: none;
+    color: gold;
+}
+
+form label textarea{
+    color: gold;
+    border: none;
+    background-color: rgb(39, 39, 39);
+    padding: 10px;
+    border-radius: 5px;
+    resize: none;
+}
+form label input{
+    color: gold;
+    border: none;
+    background-color: rgb(39, 39, 39);
+    padding: 10px;
+    border-radius: 5px;
+    resize: none;
+}
+
+form button{
+    margin-top: 10px;
+}
+
+.footer-links {
+    list-style: none;
+    display: grid;
+    gap: 1rem;
+}
+.footer-links a {
+    color: white;
+    text-decoration: none;
+}
+.footer-links a:hover {
+    text-decoration: underline;
+    color: gold;
+}
